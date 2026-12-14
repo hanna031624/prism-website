@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prism Restaurant Cafe · Lipa City, Batangas — Dining Overlooking Taal</title>
+<meta name="description" content="Contemporary-casual restaurant and cafe in Lipa City overlooking Taal. Batangas produce, mixed-cuisine cooking. Open daily 11AM–9PM. Reserve a table.">
+<meta name="theme-color" content="#14241d">
+<link rel="canonical" href="https://prismrestaurant.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prism Restaurant Cafe · Lipa City">
+<meta property="og:description" content="Batangas produce, mixed-cuisine cooking, and a view over Taal. Open daily 11AM–9PM.">
+<meta property="og:image" content="https://prismrestaurant.com/cdn/shop/files/4BDD2428-ABED-4A94-984A-9D055828ED19.jpg?v=1678083538&width=1200">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Prism Restaurant Cafe","url":"https://prismrestaurant.com/","servesCuisine":["Filipino","Contemporary","International"],"priceRange":"₱₱₱","telephone":["+63 43 727 1004","+63 917 653 0614"],"address":{"@type":"PostalAddress","streetAddress":"El Madero St., Bagong Pook","addressLocality":"Lipa City","addressRegion":"Batangas","addressCountry":"PH"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"21:00"}],"acceptsReservations":true,"sameAs":["https://www.facebook.com/prismrestaurantlipa","https://www.instagram.com/prismrestaurantlipa/"]}
+</script>
+<style>
+:root{
+  --green:#14241d; --green-2:#1c3228; --cream:#f4efe6; --paper:#fbf8f2; --ink:#1b1a17; --muted:#5d5a52;
+  --brass:#c9a05a;      /* on dark */
+  --rust:#8a4a1c;       /* on light, 6:1 on cream */
+  --line:#d9d0bf; --line-d:rgba(244,239,230,.22);
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:Karla,system-ui,sans-serif;
+  --pad:clamp(1.25rem,5vw,4.5rem);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:18px/1.65 var(--sans);color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+button{font:inherit}
+:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
+.dark :focus-visible,header :focus-visible,footer :focus-visible{outline-color:var(--brass)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:8px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.02;letter-spacing:-.01em}
+h2{font-size:clamp(2.4rem,5.5vw,4.4rem)}
+em{font-style:italic}
+.label{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--rust)}
+.dark .label,.hero .label{color:var(--brass)}
+section{padding:clamp(4.5rem,10vw,8.5rem) var(--pad)}
+.dark{background:var(--green);color:var(--cream)}
+.max{max-width:1280px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;gap:.6rem;min-height:48px;padding:.7rem 1.6rem;background:var(--cream);color:var(--green);text-decoration:none;font-weight:700;font-size:.95rem;letter-spacing:.04em;border:1.5px solid var(--cream);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:transparent;color:var(--cream)}
+.btn.line{background:transparent;color:inherit;border-color:currentColor}
+.btn.line:hover{background:var(--cream);color:var(--green)}
+.btn.solid{background:var(--green);color:var(--cream);border-color:var(--green)}
+.btn.solid:hover{background:transparent;color:var(--green)}
+.ph{background:#2a2a26;overflow:hidden}   /* photo frame */
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--green);color:var(--cream);border-bottom:1px solid var(--line-d)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;padding:0 var(--pad)}
+.logo{font-family:var(--serif);font-size:1.7rem;letter-spacing:.32em;text-decoration:none;font-weight:600}
+nav ul{display:flex;gap:2.2rem;list-style:none;align-items:center}
+nav a{text-decoration:none;font-size:.92rem;letter-spacing:.06em;padding:.5rem 0;border-bottom:1px solid transparent}
+nav a:not(.btn):hover{border-color:var(--brass)}
+nav .btn{min-height:42px;padding:.45rem 1.3rem}
+.burger{display:none;background:none;border:0;color:inherit;width:48px;height:48px;cursor:pointer}
+@media(max-width:820px){
+  .burger{display:grid;place-items:center}
+  nav ul{position:absolute;top:68px;left:0;right:0;background:var(--green);flex-direction:column;align-items:flex-start;padding:1.4rem var(--pad) 2rem;gap:1.2rem;display:none;border-bottom:1px solid var(--line-d)}
+  nav ul.open{display:flex}
+}
+
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 68px);display:grid;align-items:end;color:var(--cream);background:var(--green);padding:0}
+.hero .ph{position:absolute;inset:0}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,18,14,.88) 0%,rgba(10,18,14,.5) 38%,rgba(10,18,14,.12) 100%)}
+.hero-in{position:relative;z-index:1;padding:0 var(--pad) clamp(2rem,5vw,4rem);width:100%}
+.hero h1{font-size:clamp(3.4rem,11vw,9.5rem);line-height:.9;margin:1rem 0 1.6rem;max-width:12ch}
+.hero h1 em{color:var(--brass)}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;border-top:1px solid var(--line-d);padding-top:1.4rem}
+.hero p.lead{max-width:44ch;font-size:1.1rem}
+.status{display:flex;align-items:center;gap:.6rem;font-size:.9rem;margin-bottom:1rem}
+.dot{width:8px;height:8px;border-radius:50%;background:#8a8a80}
+.dot.on{background:#6fd48e}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* intro */
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,7vw,7rem);align-items:start}
+.intro h2{margin:1rem 0 2rem}
+.intro p{max-width:46ch;color:#34312b}
+.intro p+p{margin-top:1.1rem}
+.intro .facts{margin-top:2.4rem;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr}
+.facts div{padding:1rem 0;border-bottom:1px solid var(--line)}
+.facts dt{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.facts dd{font-family:var(--serif);font-size:1.45rem}
+.stack{position:relative;padding-bottom:18%}
+.stack .a{aspect-ratio:4/5;width:78%;margin-left:auto}
+.stack .b{aspect-ratio:1;width:48%;position:absolute;left:0;bottom:0;border:10px solid var(--cream)}
+@media(max-width:860px){.intro{grid-template-columns:1fr}.stack{order:-1}}
+
+/* spaces */
+.spaces{background:var(--paper)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:3rem}
+.head p{max-width:38ch;color:var(--muted)}
+.mosaic{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(.6rem,1.5vw,1.2rem)}
+.mosaic figure{position:relative}
+.mosaic figcaption{font-size:.82rem;color:var(--muted);padding-top:.6rem;letter-spacing:.03em}
+.m1{grid-column:span 5}.m1 .ph{aspect-ratio:4/5}
+.m2{grid-column:span 7;align-self:end}.m2 .ph{aspect-ratio:16/10}
+.m3{grid-column:span 4}.m3 .ph{aspect-ratio:3/4}
+.m4{grid-column:span 4}.m4 .ph{aspect-ratio:3/4}
+.m5{grid-column:span 4;align-self:center}.m5 .ph{aspect-ratio:4/5}
+@media(max-width:760px){.mosaic{grid-template-columns:1fr 1fr}.m1,.m2{grid-column:span 2}.m3,.m4{grid-column:span 1}.m5{grid-column:span 2}.m5 .ph{aspect-ratio:16/10}}
+
+/* kitchen */
+.food .head h2 em{color:var(--brass)}
+.dishes{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:auto auto;gap:clamp(.6rem,1.5vw,1.2rem)}
+.dishes .d1{grid-row:span 2}.d1 .ph{height:100%;min-height:420px}
+.dishes .ph{aspect-ratio:1}
+.dishes .d1 .ph{aspect-ratio:auto}
+.dishes .d4{grid-column:span 2}.d4 .ph{aspect-ratio:2/1}
+.cap{font-size:.82rem;color:rgba(244,239,230,.7);padding-top:.6rem}
+@media(max-width:760px){.dishes{grid-template-columns:1fr 1fr}.dishes .d1{grid-column:span 2;grid-row:auto}.d1 .ph{min-height:0;aspect-ratio:1}.dishes .d4{grid-column:span 2}}
+
+/* video */
+.video{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.player{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
+.player button{position:absolute;inset:0;border:0;background:none;cursor:pointer;display:grid;place-items:center;color:#fff}
+.player button .ph{position:absolute;inset:0}
+.player button .ph::after{content:"";position:absolute;inset:0;background:rgba(10,18,14,.35);transition:background .2s}
+.player button:hover .ph::after{background:rgba(10,18,14,.15)}
+.play{position:relative;z-index:1;width:84px;height:84px;border-radius:50%;background:var(--cream);color:var(--green);display:grid;place-items:center;transition:transform .2s}
+.player button:hover .play{transform:scale(1.06)}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video h2{font-size:clamp(2rem,4vw,3.2rem);margin:1rem 0 1.2rem}
+.video p{color:var(--muted);max-width:40ch}
+@media(max-width:860px){.video{grid-template-columns:1fr}}
+
+/* menu */
+.menu{background:var(--paper)}
+.menu-top{display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(2rem,6vw,6rem)}
+.menu h2{margin:1rem 0 1.4rem}
+.tabs{display:flex;gap:2rem;border-bottom:1px solid var(--line);margin-bottom:1rem;flex-wrap:wrap}
+.tab{background:none;border:0;padding:.8rem 0;cursor:pointer;color:var(--muted);font-weight:700;letter-spacing:.06em;font-size:.92rem;border-bottom:2px solid transparent;margin-bottom:-1px;min-height:48px}
+.tab[aria-selected=true]{color:var(--ink);border-color:var(--rust)}
+.item{display:grid;grid-template-columns:1fr auto;gap:.2rem 2rem;padding:1.15rem 0;border-bottom:1px solid var(--line)}
+.item h3{font-size:1.65rem}
+.item p{grid-column:1;color:var(--muted);font-size:.95rem}
+.item .price{grid-row:1;grid-column:2;font-family:var(--serif);font-size:1.4rem}
+.note{margin-top:1.4rem;font-size:.85rem;color:var(--muted)}
+@media(max-width:860px){.menu-top{grid-template-columns:1fr}}
+
+/* press */
+.quote-wrap{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(2rem,6vw,6rem)}
+.nums{display:grid;gap:2rem}
+.num b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(4rem,9vw,7rem);line-height:.9;color:var(--brass)}
+.num span{font-size:.9rem;letter-spacing:.06em}
+.q{padding:1.6rem 0;border-top:1px solid var(--line-d)}
+.q:last-child{border-bottom:1px solid var(--line-d)}
+.q p{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.2}
+.q cite{display:block;margin-top:.7rem;font-style:normal;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);font-weight:700}
+@media(max-width:860px){.quote-wrap{grid-template-columns:1fr}.nums{grid-template-columns:repeat(3,1fr);gap:1rem}.num b{font-size:3rem}}
+
+/* events */
+.events{display:grid;grid-template-columns:1fr 1fr;min-height:560px;padding:0}
+.events .ph{min-height:420px}
+.events .txt{padding:clamp(3rem,8vw,7rem) var(--pad);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;background:var(--paper)}
+.events h2{margin:1rem 0 1.4rem}
+.events p{max-width:42ch;color:var(--muted);margin-bottom:2rem}
+@media(max-width:860px){.events{grid-template-columns:1fr}}
+
+/* reserve */
+.reserve{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(2rem,7vw,7rem)}
+.reserve h2{margin:1rem 0 1.4rem}
+.reserve dl{margin-top:2.2rem;border-top:1px solid var(--line-d)}
+.reserve dl div{display:flex;justify-content:space-between;gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--line-d);flex-wrap:wrap}
+.reserve dt{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);font-weight:700}
+form{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.full{grid-column:1/-1}
+label{display:block;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;margin-bottom:.4rem;color:rgba(244,239,230,.85)}
+input,select,textarea{width:100%;font:inherit;min-height:48px;padding:.7rem .9rem;background:transparent;color:var(--cream);border:1px solid rgba(244,239,230,.45);border-radius:0}
+select option{color:#111}
+textarea{min-height:90px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--brass);outline-offset:1px;border-color:var(--brass)}
+input[aria-invalid=true]{border-color:#ff9b8a}
+input::-webkit-calendar-picker-indicator{filter:invert(.9)}
+#result{display:none;border-left:3px solid var(--brass);padding:.8rem 1rem;background:rgba(244,239,230,.07);font-size:.95rem}
+#result.err{border-color:#ff9b8a}
+@media(max-width:860px){.reserve{grid-template-columns:1fr}}
+@media(max-width:480px){form{grid-template-columns:1fr}}
+
+footer{background:#0e1a14;color:rgba(244,239,230,.8);padding:3.5rem var(--pad) 2rem;font-size:.95rem}
+footer .max{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem}
+footer .logo{display:block;color:var(--cream);margin-bottom:.8rem}
+footer a{text-decoration:none;border-bottom:1px solid var(--line-d)}
+footer a:hover{border-color:var(--brass)}
+.copy{max-width:1280px;margin:2.5rem auto 0;padding-top:1.2rem;border-top:1px solid var(--line-d);font-size:.8rem;opacity:.75}
+@media(max-width:760px){footer .max{grid-template-columns:1fr}}
+
+.rv{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#top" aria-label="Prism Restaurant Cafe — home">PRISM</a>
+    <nav aria-label="Main">
+      <button class="burger" aria-expanded="false" aria-controls="links" aria-label="Open menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+      <ul id="links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#space">Gallery</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a class="btn" href="#reserve">Reserve</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="ph"><img src="https://prismrestaurant.com/cdn/shop/files/4BDD2428-ABED-4A94-984A-9D055828ED19.jpg?v=1678083538&width=2000" alt="Dining room windows at sunset, with Taal's silhouette on the horizon" fetchpriority="high"></div>
+  <div class="hero-in">
+    <span class="label">Lipa City, Batangas</span>
+    <h1>Dinner with <em>Taal</em> in view.</h1>
+    <div class="hero-row">
+      <div>
+        <p class="status"><span class="dot" id="dot"></span><span id="status">Open daily 11AM – 9PM</span></p>
+        <p class="lead">A contemporary-casual restaurant and cafe cooking with Batangas produce, and borrowing freely from everywhere else.</p>
+      </div>
+      <div class="cta"><a class="btn" href="#reserve">Reserve a table</a><a class="btn line" href="#menu">View menu</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="max intro">
+    <div class="rv">
+      <span class="label">Lipa's hidden gem</span>
+      <h2>Two rooms.<br>One kitchen.</h2>
+      <p>Prism is split into <strong>The Cafe</strong> for coffee, pastries and unhurried afternoons, and <strong>The Restaurant</strong> for longer meals as the light changes over the lake.</p>
+      <p>We cook with what Batangas grows and raises, then push it somewhere unexpected with techniques from other cuisines. The plates are familiar. The combinations aren't.</p>
+      <dl class="facts">
+        <div><dt>Open</dt><dd>Daily, 11AM – 9PM</dd></div>
+        <div><dt>Happy hour</dt><dd>3PM – 6PM</dd></div>
+        <div><dt>Where</dt><dd>El Madero St., Bagong Pook</dd></div>
+        <div><dt>Call</dt><dd>(043) 727 1004</dd></div>
+      </dl>
+    </div>
+    <div class="stack rv">
+      <div class="a ph"><img src="https://prismrestaurant.com/cdn/shop/files/IMG_6368.jpg?v=1678087813&width=900" alt="The two-storey Prism building at dusk, lit warmly from within" loading="lazy"></div>
+      <div class="b ph"><img src="https://prismrestaurant.com/cdn/shop/files/IMG_2092.heic?v=1743665040&width=600&format=jpg" alt="A cocktail beside a bottle on a wooden table against a green curtain" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="spaces" id="space">
+  <div class="max">
+    <div class="head rv"><div><span class="label">The space</span><h2>Wood, linen,<br>green velvet.</h2></div><p>A nostalgic, serene interior, with the sound of leaves moving just outside.</p></div>
+    <div class="mosaic">
+      <figure class="m1 rv"><div class="ph"><img src="https://prismrestaurant.com/cdn/shop/files/IMG_0283.heic?v=1743665041&width=900&format=jpg" alt="A candlelit table beside a deep green curtain and a leafy plant" loading="lazy"></div><figcaption>A corner table, evening</figcaption></figure>
+      <figure class="m2 rv"><div class="ph"><img src="https://prismrestaurant.com/cdn/shop/files/IMG_6153_e7090f5b-a899-43bb-9ea6-80c428de0483.jpg?v=1678260114&width=1200" alt="Overhead view of a set white-linen table with wooden chairs" loading="lazy"></div><figcaption>Tables set for service</figcaption></figure>
+      <figure class="m3 rv"><div class="ph"><img src="https://prismrestaurant.com/cdn/shop/files/IMG_0207.heic?v=1743665041&width=800&format=jpg" alt="Sunlit dining room with wood tables and a green curtain" loading="lazy"></div><figcaption>Afternoon light</figcaption></figure>
+      <figure class="m4 rv"><div class="ph"><img src="https://prismrestaurant.com/cdn/shop/files/IMG_9334_2.jpg?v=1665984708&width=800" alt="Dining table beside a wine cellar and large indoor plants" loading="lazy"></div><figcaption>By the wine cellar</figcaption></figure>
+      <figure class="m5 rv"><div class="ph"><img src="https://prismrestaurant.com/cdn/shop/files/IMG_3503.jpg?v=1678086433&width=800" alt="Black-and-white photograph of a bride entering the cafe garden" loading="lazy"></div><figcaption>Celebrations in the garden</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="dark food">
+  <div class="max">
+    <div class="head rv"><div><span class="label">The food</span><h2>Familiar flavors,<br><em>turned slightly sideways.</em></h2></div><p style="color:rgba(244,239,230,.75)">Local Batangas produce, local and international technique, one plate at a time.</p></div>
+    <div class="dishes">
+      <figure class="d1 rv"><div class="ph"><img src="https://prismrestaurant.com/cdn/shop/files/IMG_9328.jpg?v=1665984708&width=1000" alt="Layered pastry on a deep blue plate with sauce and a butterfly-pea flower" loading="lazy"></div></figure>
+      <figure class="rv"><div class="ph"><img src="https://prismrestaurant.com/cdn/shop/files/274554343_5212565778783194_557068157053152762_n.jpg?v=1669298825&width=700" alt="Ceviche in a dark stone bowl, seen from above" loading="lazy"></div></figure>
+      <figure class="rv"><div class="ph"><img src="https://prismrestaurant.com/cdn/shop/files/83CCB01A-3736-4AE2-BAFD-5B32E0D75CDC.jpg?v=1743665005&width=700" alt="A plated meat dish with crisp garnish on a dark counter" loading="lazy"></div></figure>
+      <figure class="d4 rv"><div class="ph"><img src="https://prismrestaurant.com/cdn/shop/files/4BDD2428-ABED-4A94-984A-9D055828ED19_c2e3f991-eac9-42ea-b564-32dae2816041.jpg?v=1678086877&width=1200" alt="A spread of shared dishes including risotto, short rib and prawns" loading="lazy"></div></figure>
+    </div>
+  </div>
+</section>
+
+<section class="video max-wrap" style="padding-top:clamp(4.5rem,10vw,8.5rem)">
+  <div class="max video">
+    <div class="player rv" id="player">
+      <button type="button" aria-label="Play video: Third Wheel with Mimiyuuuh, Chef Aaron and Chef Grant">
+        <span class="ph"><img src="https://prismrestaurant.com/cdn/shop/files/mim2.png?v=1715344054&width=1200" alt="" loading="lazy"></span>
+        <span class="play"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+      </button>
+    </div>
+    <div class="rv">
+      <span class="label">Watch</span>
+      <h2>Third Wheel, with Chef Aaron and Chef Grant</h2>
+      <p>Mimiyuuuh visits the kitchen and the dining room for a Pride Month collaboration. The video loads from YouTube only when you press play.</p>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="max menu-top">
+    <div class="rv">
+      <span class="label">Menu</span>
+      <h2>The 6th Menu</h2>
+      <p style="color:var(--muted);max-width:34ch">Plain text rather than a photo of a PDF, so it can be searched, translated, read aloud and found on Google.</p>
+    </div>
+    <div class="rv">
+      <div class="tabs" role="tablist" aria-label="Menu sections">
+        <button class="tab" role="tab" id="t-rest" aria-selected="true" aria-controls="p-rest">Restaurant</button>
+        <button class="tab" role="tab" id="t-cafe" aria-selected="false" aria-controls="p-cafe" tabindex="-1">Cafe</button>
+        <button class="tab" role="tab" id="t-hh" aria-selected="false" aria-controls="p-hh" tabindex="-1">Happy hour</button>
+      </div>
+      <div role="tabpanel" id="p-rest" aria-labelledby="t-rest">
+        <div class="item"><h3>Starter name</h3><span class="price">₱ —</span><p>One line on the Batangas ingredient and the technique.</p></div>
+        <div class="item"><h3>Second starter</h3><span class="price">₱ —</span><p>Allergens and dietary notes go here.</p></div>
+        <div class="item"><h3>Main course</h3><span class="price">₱ —</span><p>What it is, where it comes from, how it's cooked.</p></div>
+        <div class="item"><h3>Dessert</h3><span class="price">₱ —</span><p>To finish.</p></div>
+      </div>
+      <div role="tabpanel" id="p-cafe" aria-labelledby="t-cafe" hidden>
+        <div class="item"><h3>Coffee</h3><span class="price">₱ —</span><p>Hot or iced.</p></div>
+        <div class="item"><h3>Pastry</h3><span class="price">₱ —</span><p>Baked daily.</p></div>
+      </div>
+      <div role="tabpanel" id="p-hh" aria-labelledby="t-hh" hidden>
+        <div class="item"><h3>Daily, 3PM – 6PM</h3><span class="price">₱ —</span><p>Featured drinks and bites at special prices.</p></div>
+      </div>
+      <p class="note">Placeholder entries: the real dishes and prices from the current menu belong here.</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="max quote-wrap">
+    <div class="nums rv">
+      <div class="num"><b>4.5</b><span>Google, 56 reviews</span></div>
+      <div class="num"><b>4.7</b><span>Facebook, 38 reviews</span></div>
+      <div class="num"><b>50</b><span>Spot.ph Great Restaurants, 2022</span></div>
+    </div>
+    <div class="rv">
+      <span class="label" style="display:block;margin-bottom:1.4rem">In the press</span>
+      <blockquote class="q"><p>A splurge-worthy gem with stunning, exclusive views.</p><cite>Rappler</cite></blockquote>
+      <blockquote class="q"><p>Fine dining and a Taal view, one hour from Manila.</p><cite>The Smart Local PH</cite></blockquote>
+      <blockquote class="q"><p>A promising dining destination.</p><cite>Metro.Style</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="events" id="events">
+  <div class="ph"><img src="https://prismrestaurant.com/cdn/shop/files/IMG_6210.jpg?v=1678429855&width=1200" alt="Long white-linen tables set for a group in the dining room" loading="lazy"></div>
+  <div class="txt">
+    <span class="label">Celebrate milestones</span>
+    <h2>Birthdays, weddings,<br>and the days between.</h2>
+    <p>Reserve a long table, or ask about hosting a larger gathering in the garden or dining room.</p>
+    <a class="btn solid" href="#reserve">Plan an event</a>
+  </div>
+</section>
+
+<section class="dark" id="reserve">
+  <div class="max reserve">
+    <div class="rv">
+      <span class="label">Reservations</span>
+      <h2>Save your table.</h2>
+      <p style="max-width:38ch;color:rgba(244,239,230,.8)">Choose a date and time and we'll confirm. For groups of nine or more, please call.</p>
+      <dl>
+        <div><dt>Hours</dt><dd>Daily, 11AM – 9PM</dd></div>
+        <div><dt>Call</dt><dd><a href="tel:+63437271004">(043) 727 1004</a> · <a href="tel:+639176530614">0917 653 0614</a></dd></div>
+        <div><dt>Find us</dt><dd>El Madero St., Bagong Pook, Lipa City</dd></div>
+      </dl>
+      <p style="margin-top:1.6rem;display:flex;gap:.8rem;flex-wrap:wrap"><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Prism+Restaurant+Cafe+Lipa+City" target="_blank" rel="noopener">Google Maps</a><a class="btn line" href="https://waze.com/ul?q=Prism%20Restaurant%20Cafe%20Lipa" target="_blank" rel="noopener">Waze</a></p>
+    </div>
+    <form id="rf" class="rv" novalidate>
+      <div class="full"><label for="n">Full name</label><input id="n" autocomplete="name" required></div>
+      <div><label for="p">Mobile number</label><input id="p" type="tel" autocomplete="tel" required></div>
+      <div><label for="g">Guests</label><select id="g"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></div>
+      <div><label for="d">Date</label><input id="d" type="date" required></div>
+      <div><label for="t">Time</label><select id="t"></select></div>
+      <div class="full"><label for="a">Seating</label><select id="a"><option>The Restaurant</option><option>The Cafe</option><option>No preference</option></select></div>
+      <div class="full"><label for="m">Allergies or occasion (optional)</label><textarea id="m"></textarea></div>
+      <div class="full"><button class="btn" type="submit" style="width:100%;justify-content:center">Request reservation</button></div>
+      <div class="full" id="result" role="status"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="max">
+    <div><span class="logo">PRISM</span>Restaurant Cafe<br>El Madero St., Bagong Pook, Lipa City, Batangas</div>
+    <div>Open daily<br>11AM – 9PM<br>Happy hour 3PM – 6PM</div>
+    <div><a href="tel:+63437271004">(043) 727 1004</a><br><a href="tel:+639176530614">+63 917 653 0614</a><br><br><a href="https://www.facebook.com/prismrestaurantlipa" target="_blank" rel="noopener">Facebook</a> &nbsp; <a href="https://www.instagram.com/prismrestaurantlipa/" target="_blank" rel="noopener">Instagram</a></div>
+  </div>
+  <p class="copy">© <span id="yr"></span> Prism Restaurant Cafe. Unofficial concept redesign using photos and video from prismrestaurant.com, for demonstration only.</p>
+</footer>
+
+<script>
+const burger=document.querySelector('.burger'),links=document.getElementById('links');
+burger.onclick=()=>{const o=links.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Close menu':'Open menu')};
+links.addEventListener('click',e=>{if(e.target.closest('a')){links.classList.remove('open');burger.setAttribute('aria-expanded',false)}});
+
+// open-now (Manila time)
+(()=>{const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Manila',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+const m=(+p.find(x=>x.type==='hour').value%24)*60+ +p.find(x=>x.type==='minute').value,open=m>=660&&m<1260;
+document.getElementById('dot').classList.toggle('on',open);
+document.getElementById('status').textContent=open?(m>=900&&m<1080?'Open now · happy hour until 6PM':'Open now · until 9PM'):'Closed · opens daily at 11AM';})();
+
+// menu tabs
+const tabs=[...document.querySelectorAll('.tab')];
+function pick(t){tabs.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on});t.focus()}
+tabs.forEach((t,i)=>{t.onclick=()=>pick(t);t.onkeydown=e=>{if(e.key==='ArrowRight')pick(tabs[(i+1)%tabs.length]);if(e.key==='ArrowLeft')pick(tabs[(i+tabs.length-1)%tabs.length])}});
+
+// YouTube facade: load the iframe only on click
+document.querySelector('#player button').onclick=function(){
+  const f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/maFWbJqWv2g?autoplay=1&rel=0';
+  f.title='Third Wheel with Mimiyuuuh, Chef Aaron and Chef Grant';
+  f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;
+  this.replaceWith(f);f.focus();
+};
+
+// reservation form
+const sel=document.getElementById('t');
+for(let h=11;h<=20;h++)for(const mm of['00','30']){if(h===20&&mm==='30')continue;const v=((h+11)%12+1)+':'+mm+(h<12?' AM':' PM');sel.add(new Option(v,v))}
+const d=document.getElementById('d'),now=new Date();d.min=d.value=new Date(now-now.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+document.getElementById('rf').addEventListener('submit',e=>{
+  e.preventDefault();
+  const n=document.getElementById('n'),p=document.getElementById('p'),r=document.getElementById('result');
+  [n,p].forEach(x=>x.setAttribute('aria-invalid',!x.value.trim()));
+  r.style.display='block';
+  if(!n.value.trim()||!p.value.trim()){r.className='full err';r.textContent='Please enter your name and mobile number.';(n.value.trim()?p:n).focus();return}
+  r.className='full';
+  r.textContent=`Thank you, ${n.value.trim()}. Requested: ${document.getElementById('g').value} guest(s), ${d.value} at ${sel.value}, ${document.getElementById('a').value}. Demo only: nothing was sent.`;
+});
+
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
